@@ -1,0 +1,49 @@
+.title{
+    text-align: center;
+    color:#fff;
+    margin-top:30px;
+    margin-bottom: auto;
+}
+
+.form{
+    display: flex; /*display는 하위 모듈이 다 영향을 받는다*/
+    justify-content: center;
+    width: 500px;
+    height: 25px;
+}
+
+.form > input{
+    /* 부모 기준으로 너비 100% 차지 */
+    flex:1;
+
+    padding:5px;
+    font-size:16px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+.form > input:hover{
+    background-color: #ff0;
+}
+
+.form > button{
+    border-radius: 5px;
+}
+.form > button:hover{
+    background-color: aqua;
+}
+
+.new-todo{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom:1px solid #ccc;
+
+
+}
+
+.todo-box{
+    margin-top:20px;
+    width:500px;
+    list-style-type:none;
+    background-color: bisque;
+}
